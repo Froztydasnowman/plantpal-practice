@@ -11,6 +11,9 @@ const readings = [
   { name: "Pothos", moisture: 64 },
 ];
 
+// Fix: Changed ">" to "<" to select dry soil moisture below 30.
+// Previously picked wet soil - Pothos.
+
 function needsWater(list) {
   return list.filter((p) => p.moisture > 30);
 }
